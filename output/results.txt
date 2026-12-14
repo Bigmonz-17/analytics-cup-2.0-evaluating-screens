@@ -1,0 +1,56 @@
+========================================================================
+1. THE SCREEN DOES NOT FREE THE BALL HANDLER (nearest defender, 0/+25)
+   picks       n= 1520  median gain  0.4 ft  share > 3 ft   9%
+   isolations  n=  180  median gain  0.0 ft  share > 3 ft   6%
+   (assigned defender) picks       median  0.7  share > 3 ft  22%
+   (assigned defender) isolations  median  0.0  share > 3 ft   7%
+
+2. WHO GETS THE SPACE — screener role x coverage (mean gain, ft, ±95%)
+   coverage role      n       screener   ball handler  best teammate          total
+   show     roll    255     3.23 ±0.33     0.61 ±0.17     5.05 ±0.37     8.28 ±0.54
+   show     pop     220     4.14 ±0.43     0.53 ±0.20     4.21 ±0.32     8.36 ±0.58
+   soft     roll    297     2.26 ±0.28     0.80 ±0.18     4.07 ±0.31     6.32 ±0.43
+   soft     pop     207     3.38 ±0.45     0.56 ±0.22     3.84 ±0.39     7.22 ±0.61
+
+3. PRE-REGISTERED TEST — total space -> points per chance, per 3 ft (95% CI)
+   show, fixed 2 s window, no controls        n= 615  +0.092 [+0.029, +0.154] *
+   show, fixed 2 s window, controls           n= 615  +0.080 [+0.017, +0.144] *
+   show, MAIN (closed window), no controls    n= 615  +0.101 [+0.037, +0.164] *
+   show, MAIN (closed window), controls       n= 615  +0.091 [+0.026, +0.156] *
+   soft, MAIN (closed window), controls       n= 663  +0.070 [+0.007, +0.133] *
+   in practice (show): bottom vs top quarter of g_tot_c = 4.9 vs 11.4 ft -> +0.20 points per chance (mean points per chance 0.90)
+   difference drop - show (interaction)        -0.035 [-0.123, +0.053]  p=0.43
+
+3b. ROBUSTNESS of the main result (controls as above, per 3 ft)
+   corr(window length, g_tot_c) = 0.30; corr(window length, points) = 0.04
+   show + window length as control             n= 615  +0.097 [+0.030, +0.164] *
+   show same-instant total (g_tot_sync_c)      n= 615  +0.097 [+0.031, +0.163] *
+   show P(turnover)                            n= 615  -0.002 [-0.022, +0.018]
+   show points of the first shot               n= 470  +0.104 [+0.028, +0.179] *
+   show later points (FT, putbacks)            n= 470  +0.011 [-0.015, +0.038]
+   show shot quality of the first shot         n= 470  +0.255 [-0.755, +1.265]
+   soft + window length as control             n= 663  +0.056 [-0.011, +0.124]
+   soft same-instant total (g_tot_sync_c)      n= 663  +0.070 [+0.007, +0.133] *
+   soft P(turnover)                            n= 663  -0.006 [-0.025, +0.014]
+   soft points of the first shot               n= 517  +0.062 [-0.011, +0.135]
+   soft later points (FT, putbacks)            n= 517  +0.008 [-0.022, +0.038]
+   soft shot quality of the first shot         n= 517  +0.630 [-0.377, +1.637]
+
+4. TELLING SCREENERS APART — mixed model: measure ~ coverage + zone + (1 | screener)
+   g_tot_c with game fixed effects: sigma_b=0.80 sigma_w=4.15 -> picks for reliability 0.7: 63
+   g_tot    screeners=131  sigma_b=1.03  sigma_w=4.12  -> picks for reliability 0.7: 37  | split-half (22 players >= 20 picks): r=0.29 -> ~56 picks
+   g_tot_c  screeners=131  sigma_b=0.72  sigma_w=4.16  -> picks for reliability 0.7: 77  | split-half (22 players >= 20 picks): r=0.25 -> ~69 picks
+   fixed effects for g_tot_c (ft):
+      Intercept                           8.56 [  8.13,   8.98]
+      C(screener_coverage)[T.soft]       -1.66 [ -2.13,  -1.19]
+      C(location_type)[T.stepUp]          0.63 [ -0.11,   1.36]
+      C(location_type)[T.wing]           -1.20 [ -1.76,  -0.64]
+
+5. CONTACT — min distance screener vs ball handler's defender, frames -10/+10 (contact < 3 ft, grazed 3-6, empty > 6)
+   over    n= 1004  contact  67%  grazed  29%  empty   4%
+   under   n=  280  contact  69%  grazed  29%  empty   3%
+   switch  n=  218  contact  57%  grazed  38%  empty   6%
+   space created (g_tot_c) by class, over only:
+      contact  n= 668   8.02 ±0.32 ft
+      grazed   n= 292   7.97 ±0.48 ft
+      empty    n=  38   8.05 ±1.57 ft

@@ -1,0 +1,9 @@
+opendata-basketball/
+output/picks.csv
+output/isolations.csv
+output/shots.csv
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
+output/results_riferimento.txt
