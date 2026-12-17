@@ -1,6 +1,6 @@
 # Evaluating screens: easy to see, hard to measure
 
-**Video:** [YouTube link] · **Data:** SkillCorner open data, Liga ACB 2025-26 (10 games) · **License:** MIT
+**Video:** [YouTube](https://www.youtube.com/watch?v=wOioVHp_QcY) · **Data:** SkillCorner open data, Liga ACB 2025-26 (10 games) · **License:** MIT
 
 ## 1. The problem
 I play basketball as a big man, and on offense most of what I do is set screens, mostly in the pick-and-roll. The problem is that I don't know how to grade my screens: I only see how the action ends. Sometimes I set a great screen and my point guard loses the ball; sometimes I screen nothing and he hits a tough shot. No box-score stat tells you whether a big is good at creating good looks, even though the pick-and-roll is the most used action in pro basketball. Now imagine a scout who wants to pair a big man with his point guard: 50 profiles to check, time to watch 5. This is a shot-quality question seen from the screen: can we measure how well a screener creates good looks, for himself or his teammates? (Spoiler: it is hard.)

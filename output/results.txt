@@ -12,7 +12,7 @@
    soft     roll    297     2.26 ±0.28     0.80 ±0.18     4.07 ±0.31     6.32 ±0.43
    soft     pop     207     3.38 ±0.45     0.56 ±0.22     3.84 ±0.39     7.22 ±0.61
 
-3. PRE-REGISTERED TEST — total space -> points per chance, per 3 ft (95% CI)
+3. MAIN HYPOTHESIS — total space -> points per chance, per 3 ft (95% CI)
    show, fixed 2 s window, no controls        n= 615  +0.092 [+0.029, +0.154] *
    show, fixed 2 s window, controls           n= 615  +0.080 [+0.017, +0.144] *
    show, MAIN (closed window), no controls    n= 615  +0.101 [+0.037, +0.164] *

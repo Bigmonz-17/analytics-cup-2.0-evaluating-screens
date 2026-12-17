@@ -5,7 +5,7 @@
 Prints:
   1. the screen does not free the ball handler (pick vs isolation, nearest defender)
   2. who gets the space: screener role (pop/roll) x coverage (show/soft)
-  3. the pre-registered test: total space -> points against the show, with controls
+  3. the main hypothesis: total space -> points against the show, with controls
   4. how many picks are needed to tell screeners apart (mixed model + split-half)
 """
 import warnings
@@ -96,7 +96,7 @@ def main():
                 cells.append(f"{v.mean():6.2f} ±{1.96 * v.std() / np.sqrt(len(v)):.2f}")
             print(f"   {cov:<9}{role:<6}{len(g):>5}" + "".join(f"{c:>15}" for c in cells))
 
-    print("\n3. PRE-REGISTERED TEST — total space -> points per chance, per 3 ft (95% CI)")
+    print("\n3. MAIN HYPOTHESIS — total space -> points per chance, per 3 ft (95% CI)")
     ctrl = " + g_bh + C(location_type) + C(game_id)"
     for label, df, x, c in (
         ("show, fixed 2 s window, no controls", show, "g_tot", ""),
